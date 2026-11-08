@@ -1,0 +1,42 @@
+star_salmon quant: 10 nextflow / 10 horus files, 10 byte-identical
+salmon quant: 10 nextflow / 10 horus files, 10 byte-identical
+featureCounts summary: 12 nextflow / 12 horus files, 12 byte-identical
+MultiQC general stats: 1 nextflow / 1 horus files, 0 byte-identical
+STAR Log.final.out: 12 nextflow / 12 horus files, 0 byte-identical
+Picard markdup metrics: 12 nextflow / 12 horus files, 0 byte-identical
+bigWig: 36 nextflow / 36 horus files, 36 byte-identical
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [GM12878_REP1][fastqc_trimmed-percent_duplicates]: 57.62052940267247 vs 57.62052940267246
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [GM12878_REP1 Read 1][fastqc_trimmed-percent_duplicates]: 57.42360058001098 vs 57.42360058001096
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [GM12878_REP1 Read 2][fastqc_trimmed-percent_duplicates]: 57.81745822533397 vs 57.81745822533396
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [GM12878_REP2][fastqc_trimmed-percent_duplicates]: 58.170302547946974 vs 58.17030254794703
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [GM12878_REP2 Read 1][fastqc_trimmed-percent_duplicates]: 57.70714425238898 vs 57.70714425238902
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [GM12878_REP2 Read 2][fastqc_trimmed-percent_duplicates]: 58.63346084350496 vs 58.633460843505034
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [H1_REP1][fastqc_trimmed-percent_duplicates]: 9.079595952786008 vs 9.079595952786029
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [H1_REP1 Read 1][fastqc_trimmed-percent_duplicates]: 5.5547373728678195 vs 5.554737372867791
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [H1_REP1 Read 2][fastqc_trimmed-percent_duplicates]: 12.604454532704196 vs 12.604454532704267
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [H1_REP2][fastqc_trimmed-percent_duplicates]: 48.604697403636806 vs 48.60469740363683
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [H1_REP2 Read 1][fastqc_trimmed-percent_duplicates]: 48.755739679924694 vs 48.75573967992468
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [H1_REP2 Read 2][fastqc_trimmed-percent_duplicates]: 48.45365512734892 vs 48.45365512734897
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HCM_REP1][fastqc_trimmed-percent_duplicates]: 58.22230878474266 vs 58.22230878474268
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HCM_REP1 Read 1][fastqc_trimmed-percent_duplicates]: 59.134564436401355 vs 59.13456443640131
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HCM_REP1 Read 2][fastqc_trimmed-percent_duplicates]: 57.31005313308396 vs 57.310053133084054
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HCM_REP2][fastqc_trimmed-percent_duplicates]: 54.206765425789385 vs 54.206765425789406
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HCM_REP2 Read 1][fastqc_trimmed-percent_duplicates]: 54.99793765602939 vs 54.99793765602938
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HCM_REP2 Read 2][fastqc_trimmed-percent_duplicates]: 53.41559319554938 vs 53.41559319554943
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HPF_REP1][fastqc_trimmed-percent_duplicates]: 64.59471001583321 vs 64.59471001583323
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HPF_REP1 Read 1][fastqc_trimmed-percent_duplicates]: 64.6513010739242 vs 64.65130107392423
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HPF_REP2 Read 1][fastqc_trimmed-percent_duplicates]: 57.73016669686472 vs 57.730166696864686
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [HPF_REP2 Read 2][fastqc_trimmed-percent_duplicates]: 57.50119440127898 vs 57.50119440127902
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP1][custom_content_dupradar-dupRadar_intercept]: 0.437442753769857 vs 0.437442743960738
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP1][fastqc_trimmed-percent_duplicates]: 65.7908986127784 vs 65.79089861277839
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP1 Read 1][fastqc_trimmed-percent_duplicates]: 66.08975146089205 vs 66.08975146089206
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP1 Read 2][fastqc_trimmed-percent_duplicates]: 65.49204576466477 vs 65.49204576466474
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP2][fastqc_trimmed-percent_duplicates]: 60.092380949460335 vs 60.09238094946038
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP2 Read 1][fastqc_trimmed-percent_duplicates]: 60.40279436517306 vs 60.40279436517311
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [K562_REP2 Read 2][fastqc_trimmed-percent_duplicates]: 59.78196753374762 vs 59.78196753374764
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [MCF7_REP1][fastqc_trimmed-percent_duplicates]: 34.65718247100723 vs 34.6571824710072
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [MCF7_REP1 Read 1][fastqc_trimmed-percent_duplicates]: 35.711824936857695 vs 35.71182493685765
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [MCF7_REP1 Read 2][fastqc_trimmed-percent_duplicates]: 33.60254000515677 vs 33.60254000515674
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [MCF7_REP2][fastqc_trimmed-percent_duplicates]: 41.071149158254265 vs 41.071149158254215
+WITHIN TOLERANCE MultiQC general stats multiqc_general_stats.txt [MCF7_REP2 Read 2][fastqc_trimmed-percent_duplicates]: 39.9552348984671 vs 39.95523489846702
+PASS (34 cells within tolerance rtol=0.001 atol=2.0)

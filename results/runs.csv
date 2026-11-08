@@ -1,0 +1,5 @@
+run,engine,resources,wall_s,cost_usd,slurm_jobs,cpu_h_used,cpu_h_requested,mean_queue_wait_s,node_h,peak_mem_gb_max
+nextflow-1,nf,nf-core default labels,8907.9,9.54,465,29.4,66.942,567.0,10.468,55.24
+nextflow-2,nf,nf-core default labels,8625.7,9.31,466,29.22,65.14,551.3,10.236,55.61
+horus-same-sizes,horus,nf-core default labels,8209.9,8.83,491,28.097,62.23,468.1,9.741,55.46
+horus-right-sized,horus,"measured, right-sized",5738.5,6.38,500,29.977,47.356,53.3,7.398,55.54

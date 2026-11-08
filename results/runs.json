@@ -1,0 +1,202 @@
+[
+ {
+  "run": "nextflow-1",
+  "engine": "nf",
+  "rc": 0,
+  "start": 1793848234.158835,
+  "end": 1793857142.0587554,
+  "wall_s": 8907.9,
+  "jobs": 465,
+  "cpu_h": 29.4,
+  "requested_cpu_h": 66.942,
+  "queue_wait_s_mean": 567.0,
+  "peak_mem_gb_max": 55.24,
+  "queues": {
+   "compute": {
+    "nodes": 3,
+    "node_h": 7.531,
+    "usd": 6.844,
+    "vcpu_h": 120.493,
+    "cpu_h": 19.538,
+    "busy_share": 0.162
+   },
+   "highmem": {
+    "nodes": 4,
+    "node_h": 2.937,
+    "usd": 1.768,
+    "vcpu_h": 23.493,
+    "cpu_h": 9.862,
+    "busy_share": 0.42
+   }
+  },
+  "usd": {
+   "nodes": 8.61,
+   "head": 0.3,
+   "fsx": 0.63,
+   "total": 9.54
+  },
+  "transfers": null,
+  "node_h": 10.468
+ },
+ {
+  "run": "nextflow-2",
+  "engine": "nf",
+  "rc": 0,
+  "start": 1793979019.3372443,
+  "end": 1793987645.0700173,
+  "wall_s": 8625.7,
+  "jobs": 466,
+  "cpu_h": 29.22,
+  "requested_cpu_h": 65.14,
+  "queue_wait_s_mean": 551.3,
+  "peak_mem_gb_max": 55.61,
+  "node_h": 10.236,
+  "queues": {
+   "compute": {
+    "nodes": 3,
+    "node_h": 7.325,
+    "usd": 6.657,
+    "vcpu_h": 117.2,
+    "cpu_h": 18.746,
+    "busy_share": 0.16
+   },
+   "highmem": {
+    "nodes": 4,
+    "node_h": 2.911,
+    "usd": 1.753,
+    "vcpu_h": 23.284,
+    "cpu_h": 10.473,
+    "busy_share": 0.45
+   }
+  },
+  "usd": {
+   "nodes": 8.41,
+   "head": 0.29,
+   "fsx": 0.61,
+   "total": 9.31
+  },
+  "transfers": null
+ },
+ {
+  "run": "horus-same-sizes",
+  "engine": "horus",
+  "rc": 0,
+  "start": 1793955023.2582283,
+  "end": 1793963233.1339757,
+  "wall_s": 8209.9,
+  "jobs": 491,
+  "cpu_h": 28.097,
+  "requested_cpu_h": 62.23,
+  "queue_wait_s_mean": 468.1,
+  "peak_mem_gb_max": 55.46,
+  "node_h": 9.741,
+  "queues": {
+   "compute": {
+    "nodes": 3,
+    "node_h": 6.869,
+    "usd": 6.243,
+    "vcpu_h": 109.907,
+    "cpu_h": 17.894,
+    "busy_share": 0.163
+   },
+   "highmem": {
+    "nodes": 4,
+    "node_h": 2.872,
+    "usd": 1.729,
+    "vcpu_h": 22.973,
+    "cpu_h": 10.203,
+    "busy_share": 0.444
+   }
+  },
+  "usd": {
+   "nodes": 7.97,
+   "head": 0.28,
+   "fsx": 0.58,
+   "total": 8.83
+  },
+  "transfers": {
+   "events": 282,
+   "finished": 141,
+   "cross_location": 0
+  },
+  "vs_nf": {
+   "nextflow-2": {
+    "wall_s": -415.8,
+    "wall_s_pct": -4.8,
+    "usd": -0.48,
+    "usd_pct": -5.2,
+    "node_h": -0.495,
+    "node_h_pct": -4.8
+   },
+   "nextflow-1": {
+    "wall_s": -698.0,
+    "wall_s_pct": -7.8,
+    "usd": -0.71,
+    "usd_pct": -7.4,
+    "node_h": -0.727,
+    "node_h_pct": -6.9
+   }
+  }
+ },
+ {
+  "run": "horus-right-sized",
+  "engine": "horus",
+  "rc": 0,
+  "start": 1793972844.5881267,
+  "end": 1793978583.0952199,
+  "wall_s": 5738.5,
+  "jobs": 500,
+  "cpu_h": 29.977,
+  "requested_cpu_h": 47.356,
+  "queue_wait_s_mean": 53.3,
+  "peak_mem_gb_max": 55.54,
+  "node_h": 7.398,
+  "queues": {
+   "compute": {
+    "nodes": 4,
+    "node_h": 4.315,
+    "usd": 3.922,
+    "vcpu_h": 69.044,
+    "cpu_h": 20.397,
+    "busy_share": 0.295
+   },
+   "highmem": {
+    "nodes": 4,
+    "node_h": 3.083,
+    "usd": 1.857,
+    "vcpu_h": 24.664,
+    "cpu_h": 9.58,
+    "busy_share": 0.388
+   }
+  },
+  "usd": {
+   "nodes": 5.78,
+   "head": 0.2,
+   "fsx": 0.4,
+   "total": 6.38
+  },
+  "transfers": {
+   "events": 282,
+   "finished": 141,
+   "cross_location": 0
+  },
+  "vs_nf": {
+   "nextflow-2": {
+    "wall_s": -2887.2,
+    "wall_s_pct": -33.5,
+    "usd": -2.93,
+    "usd_pct": -31.5,
+    "node_h": -2.838,
+    "node_h_pct": -27.7
+   },
+   "nextflow-1": {
+    "wall_s": -3169.4,
+    "wall_s_pct": -35.6,
+    "usd": -3.16,
+    "usd_pct": -33.1,
+    "node_h": -3.07,
+    "node_h_pct": -29.3
+   }
+  }
+ }
+]
