@@ -1,0 +1,1 @@
+nextflow run nf-core/rnaseq -r 3.27.0 -profile singularity -c /fsx/bench/rnaseq-real/slurm.config -c /fsx/bench/trace.config -params-file /fsx/bench/rnaseq-real/params.yaml --outdir outdir -with-trace trace.txt -with-report report.html

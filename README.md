@@ -19,9 +19,9 @@ Horus right-sized compared with the Nextflow mean (8,767 s, $9.43): **34.5% less
 
 Even at the same resource requests as Nextflow, Horus finished up to 7.8% faster and 7.4% cheaper.
 
-## Why Horus wins
+## Where the time went
 
-Horus measures every task in every run: mean CPU cores, peak memory and wall time. nf-core's default labels requested 65-67 CPU-hours for jobs that used about 29. That is 2.2 times the CPU the pipeline needed, so tasks sat in the Slurm queue waiting for space they never used.
+Horus measures every task in every run: mean CPU cores, peak memory and wall time. nf-core's default labels requested 65-67 CPU-hours for jobs that used about 29. That is 2.2 to 2.3 times the CPU the pipeline needed, so tasks sat in the Slurm queue waiting for space they never used.
 
 Sizing each step from one measured Horus run had these effects:
 
@@ -45,7 +45,7 @@ The concordance reports are in [`results/concordance/`](results/concordance/).
 | | |
 | --- | --- |
 | Pipeline | nf-core/rnaseq 3.27.0 |
-| Engines | Nextflow 26.10.4; Horus (horus-runtime 0.8.7, horus-slurm 0.6.2) running a native port of the pipeline |
+| Engines | Nextflow 26.10.4; Horus (horus-runtime 0.8.7.post87, commit ab6b06b; horus-slurm 0.6.2; horus-singularity 0.4.0) running a native port of the pipeline |
 | Data | 12 human RNA-seq samples, 15M read pairs each: GM12878, K562, MCF7, H1 (nf-core `test_full`), HPF, HCM (ENA) |
 | Reference | GENCODE v46, GRCh38 |
 | Cluster | AWS ParallelCluster 3.16.2, eu-west-1, Slurm, on-demand nodes |
@@ -66,22 +66,32 @@ results/
   runs.json               # full per-run report, including per-queue node-hours and cost
   rightsize-table.md      # per-process request before and after sizing, with measured use
   concordance/            # output comparison of each Horus run against each Nextflow run
+  slurm/
+    jobs-nextflow-2.txt        # scontrol show job record for every Slurm job, one per line
+    jobs-horus-same-sizes.txt
+    jobs-horus-right-sized.txt
+    instances.tsv              # EC2 instance states sampled during the session: epoch, instance, type, launch time, state
 runs/
-  nextflow-1/             # Nextflow trace.txt and execution report.html
+  trace.config            # extra trace fields used for both Nextflow runs
+  nextflow-1/             # Nextflow launch.txt, resolved params.json, trace.txt and execution report.html
   nextflow-2/
   horus-same-sizes/       # Horus per-task resource_report.json
   horus-right-sized/
 ```
 
+## Queue wait from Slurm's own records
+
+Queue wait is `StartTime - SubmitTime` from Slurm's job records (`scontrol show job`), captured for every job. The records in [`results/slurm/`](results/slurm/) cover Nextflow run 2 and both Horus runs, which ran in the same cluster session. Averaging them gives the table's 551 s, 468 s and 53 s. Median wait went from 248 s (Nextflow) to 1 s (Horus, right-sized), and 443 of the 500 right-sized jobs started on Slurm's main scheduling pass.
+
 ## Run it yourself
 
 ```bash
-pip install horus-runtime
+pip install horus-runtime horus-slurm
 git clone https://github.com/temple-compute/pantheon
 cd pantheon/workflows/nf-core-ports/w02-rnaseq
 ```
 
-Point the Slurm targets at your partition and account, then run `workflow.real.yaml` (nf-core default resources) or `workflow.real.rightsized.yaml` (the right-sized configuration from this benchmark). Every run writes a resource report showing what each step used.
+Point the Slurm targets at your partition and account, then run `workflow.real.yaml` (nf-core default resources) or `workflow.real.rightsized.yaml` (the right-sized configuration from this benchmark). To see what each step used, open the port in [Horus](https://os.templecompute.com/library/nf-core-rnaseq-53d4f3), which charts every task's CPU and memory on every run.
 
 - Horus: [templecompute.com/horus](https://templecompute.com/horus/)
 - Engine source: [github.com/temple-compute/horus-runtime](https://github.com/temple-compute/horus-runtime)
