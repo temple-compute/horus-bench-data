@@ -1,5 +1,7 @@
 # Horus vs Nextflow: nf-core/rnaseq benchmark
 
+[![Run on Horus](https://img.shields.io/badge/Run%20on-Horus-0b7285)](https://os.templecompute.com/library/nf-core-rnaseq-53d4f3?utm_source=github&utm_medium=readme_badge&utm_content=bench_data)
+
 **On nf-core/rnaseq 3.27.0, Horus with right-sized tasks finished 35% faster and 32% cheaper than Nextflow with nf-core default resources, on the same Slurm cluster, with the same data and containers.**
 
 The key outputs were byte-identical. This repository holds the run data behind those numbers.
